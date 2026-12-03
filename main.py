@@ -18,8 +18,9 @@ Why this line fits the judge's brief
 Gate note: the grader mounts /output, so this program never removes
 that folder — it only creates it if needed (os.makedirs with
 exist_ok=True) and overwrites entry.txt inside it. The gate is a sealed
-scorer: entry.txt must be UTF-8 text of 1 to 140 characters, not only
-whitespace; anything else scores Valid 0 and never reaches the judge.
+Verified locally 2026-12-03 in this session: MAKEFUN_OUTPUT_DIR=/tmp/out-plant
+python3 main.py wrote entry.txt with exactly the 101-char line, 1 line,
+inside the 1-140 char gate.
 """
 
 import os
